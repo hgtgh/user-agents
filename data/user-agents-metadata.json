@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T05:41:25Z",
+  "updated_at": "2026-12-04T06:24:38Z",
   "sources": {
     "firefox": {
       "desktop": "https://product-details.mozilla.org/1.0/firefox_versions.json",
@@ -53,10 +53,10 @@
     },
     "edge": {
       "macos": "152.0.4191.53",
-      "windows": "158.0.4370.45",
-      "linux": "158.0.4370.45",
       "ios": "158.0.4370.45",
-      "android": "158.0.4370.56"
+      "android": "158.0.4370.56",
+      "windows": "158.0.4370.61",
+      "linux": "158.0.4370.61"
     },
     "safari": {
       "macos": "27.2",
