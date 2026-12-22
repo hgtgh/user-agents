@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T13:37:46Z",
+  "updated_at": "2026-12-22T13:00:50Z",
   "sources": {
     "firefox": {
       "desktop": "https://product-details.mozilla.org/1.0/firefox_versions.json",
@@ -17,12 +17,12 @@
   },
   "resolved_versions": {
     "firefox": {
-      "windows": "162.0.1",
-      "macos": "162.0.1",
-      "linux": "162.0.1",
-      "ubuntu": "162.0.1",
-      "android": "162.0.1",
-      "ios": "162.0.1"
+      "windows": "162.0.2",
+      "macos": "162.0.2",
+      "linux": "162.0.2",
+      "ubuntu": "162.0.2",
+      "android": "162.0.2",
+      "ios": "162.0.2"
     },
     "chrome": {
       "windows": [
@@ -54,9 +54,9 @@
     "edge": {
       "macos": "152.0.4191.53",
       "android": "158.0.4370.61",
-      "windows": "159.0.4402.72",
       "linux": "159.0.4402.72",
-      "ios": "159.0.4402.70"
+      "ios": "159.0.4402.70",
+      "windows": "159.0.4402.78"
     },
     "safari": {
       "macos": "27.3",
